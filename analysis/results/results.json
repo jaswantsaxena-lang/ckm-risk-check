@@ -1,0 +1,13 @@
+{
+  "variables_used": {
+    "2017-Mar2020|wt": "WTMECPRP",
+    "2017-Mar2020|bp_meds": "BPQ050A",
+    "2017-Mar2020|statin": "RXQ_RX drug names",
+    "Aug2021-Aug2023|wt": "WTMEC2YR",
+    "Aug2021-Aug2023|bp_meds": "BPQ150",
+    "Aug2021-Aug2023|statin": "BPQ101D (cholesterol-medicine question)"
+  },
+  "n_prevent": 6918,
+  "n_kfre": 1047,
+  "pct_reclassified_any": 7.551679415416507
+}

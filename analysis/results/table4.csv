@@ -1,0 +1,13 @@
+,Measure,% (95% CI),"US adults, millions (95% CI)"
+0,Adults with eGFR 15–59 and a UACR result (unweighted n),"1,047",
+1,"US adults represented, millions",12.6 (11.3–13.9),
+2,eGFR <30,5.5 (3.6–7.5),0.7 (0.5–0.9)
+3,UACR >300 mg/g,7.7 (5.7–9.8),1.0 (0.7–1.2)
+4,Either eGFR <30 or UACR >300 (usual referral rules),10.7 (8.3–13.0),1.3 (1.1–1.6)
+5,5-year KFRE ≥3%,14.6 (11.4–17.8),1.8 (1.4–2.2)
+6,5-year KFRE ≥5%,10.4 (7.5–13.3),1.3 (1.0–1.7)
+7,2-year KFRE >10% (multidisciplinary care),2.8 (1.3–4.4),0.4 (0.2–0.5)
+8,KFRE ≥3% but neither usual rule met,5.3 (3.5–7.2),0.7 (0.4–0.9)
+9,KFRE ≥5% but neither usual rule met,2.6 (1.3–3.8),0.3 (0.2–0.5)
+10,eGFR <30 but 5-year KFRE <3%,0.0 (0.0–0.0),0.0 (0.0–0.0)
+11,Any KDIGO cue (usual rules or KFRE ≥3%),16.0 (12.8–19.2),2.0 (1.6–2.4)
