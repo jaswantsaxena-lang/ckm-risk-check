@@ -1,5 +1,7 @@
 # CKM Risk Check
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25026959.svg)](https://doi.org/10.5281/zenodo.25026959) [![Verify equations](https://github.com/jaswantsaxena-lang/ckm-risk-check/actions/workflows/verify.yml/badge.svg)](https://github.com/jaswantsaxena-lang/ckm-risk-check/actions/workflows/verify.yml)
+
 **Live calculator:** https://jaswantsaxena-lang.github.io/ckm-risk-check/
 
 A free, open-source calculator that puts cardiovascular and kidney risk side by side, using published equations only:
@@ -52,7 +54,12 @@ Run it with `node verification/test_engine.js`. The same check runs automaticall
 
 ## Citation
 
-See `CITATION.cff`. A Zenodo DOI is minted for each release.
+Saxena JN. *CKM Risk Check: an open, browser-based calculator for cardiovascular-kidney-metabolic risk using the PREVENT equations and the Kidney Failure Risk Equation* (version 1.0.0) [software]. Zenodo; 2026. https://doi.org/10.5281/zenodo.25026960
+
+- Version 1.0.0 DOI: [10.5281/zenodo.25026960](https://doi.org/10.5281/zenodo.25026960)
+- All versions, which always resolves to the latest: [10.5281/zenodo.25026959](https://doi.org/10.5281/zenodo.25026959)
+
+Machine-readable metadata is in `CITATION.cff`.
 
 ## License
 

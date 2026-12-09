@@ -3,8 +3,16 @@ message: "If you use this calculator or its code, please cite it as below."
 title: "CKM Risk Check: an open, browser-based calculator for cardiovascular-kidney-metabolic risk using the PREVENT equations and the Kidney Failure Risk Equation"
 type: software
 version: 1.0.0
-date-released: 2026-12-08
+date-released: 2026-12-10
 license: MIT
+doi: 10.5281/zenodo.25026960
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25026960
+    description: "Version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25026959
+    description: "All versions (concept DOI)"
 repository-code: "https://github.com/jaswantsaxena-lang/ckm-risk-check"
 url: "https://jaswantsaxena-lang.github.io/ckm-risk-check/"
 authors:
